@@ -254,3 +254,6 @@ commit;
 
 select State , Capital , Population , rank() over(order by Population desc)as population_rank
 from population;
+
+select state , capital , population , total_population_cover ,round(sum(total_population_cover) over(order by `rank`),2)as total_runnig_percentage
+from population;
